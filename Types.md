@@ -5,6 +5,7 @@
     slug: { singular: 'page', plural: 'pages' },
     label: { singular: 'Pages, plural: 'Pages' },
     single: false,
+    group: 'Blog',
     attributes: [
       ...
     ]
@@ -26,6 +27,10 @@ The label is shown on the ui. It is defined in both singular and plural form.
 ## single
 
 The single option indicates if the type is a single type. Single types do have a lists so you only get one of them for the project.
+
+## group
+
+Groups this type into a menu item. Group is not required.
 
 ## attributes
 
