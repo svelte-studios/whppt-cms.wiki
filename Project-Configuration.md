@@ -29,7 +29,7 @@ The name option is the name of your project that is displayed in the UI.
 
 The db option is the database client used for the project.
 
-Whppt currently supports an Elasticsearch client out the box. See <here> for how to use configure the client. To implement your own client you can see the source code for how the Elasticsearch client is implemented. Documentation on how to build a client will be comming soon.
+Whppt currently supports an Elasticsearch client out the box. See [here](https://github.com/svelte-studios/whppt-cms/wiki/ElasticDB-Client) for how to use configure the client. To implement your own client you can see the source code for how the Elasticsearch client is implemented. Documentation on how to build a client will be comming soon.
 
 ### cloudinary
 
@@ -37,4 +37,4 @@ The cloudinary option is the Cloudinary configuration used with the Cloudinary i
 
 ### types
 
-The types option is where you specify the different types support in your project. See <here> for how to configure types.
+The types option is where you specify the different types support in your project. See [here](https://github.com/svelte-studios/whppt-cms/wiki/Types) for how to configure types.
