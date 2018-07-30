@@ -34,4 +34,4 @@ Groups this type into a menu item. Group is not required.
 
 ## attributes
 
-Attributes define the types fields. See <> for how to configure attributes.
+Attributes define the types fields. See [here](https://github.com/svelte-studios/whppt-cms/wiki/Attributes) for how to configure attributes.
