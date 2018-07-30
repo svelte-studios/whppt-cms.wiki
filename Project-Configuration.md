@@ -27,7 +27,9 @@ The name option is the name of your project that is displayed in the UI.
 
 ### db
 
-The db option is the database client used. Whppt currently supports an Elasticsearch client out the box. See <here> for how to use configure the client. To implement your own client you can see the source code for how the Elasticsearch client is implemented. Documentation on how to build a client will be comming soon.
+The db option is the database client used for the project.
+
+Whppt currently supports an Elasticsearch client out the box. See <here> for how to use configure the client. To implement your own client you can see the source code for how the Elasticsearch client is implemented. Documentation on how to build a client will be comming soon.
 
 ### cloudinary
 
