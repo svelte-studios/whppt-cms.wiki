@@ -34,7 +34,7 @@ The security option defines the token and user. Currently Whppt only support thi
 ### token
 
 Tokens are used to create JWT tokens that are stored in the browsers local storage or returned by the graph.
-See[jwt](https://jwt.io/) for more info.
+See [jwt](https://jwt.io/) for more info.
 
 ### rootUser
 
