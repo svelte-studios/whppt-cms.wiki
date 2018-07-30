@@ -1,5 +1,3 @@
-# Configuring your Whppt projects
-
 Currently projects in Whppt are configured using a configuration file. In the future we aim to have the configuration in the database.
 
 ## Options
